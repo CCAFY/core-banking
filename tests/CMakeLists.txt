@@ -13,6 +13,7 @@ endif()
 add_executable(ledger_tests
   support/db_fixture.cpp
   test_smoke.cpp
+  test_schema.cpp
 )
 target_include_directories(ledger_tests PRIVATE ${PQ_INCLUDE_DIR} ${CMAKE_CURRENT_SOURCE_DIR})
 target_compile_definitions(ledger_tests PRIVATE
